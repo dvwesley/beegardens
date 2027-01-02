@@ -1,3 +1,4 @@
+
 # Privacy policy
 
 **Effective date: 2 January 2027**
@@ -84,7 +85,7 @@ If your version is too old, the game asks you to update it through Google Play.
 The game has leaderboards through Google Play Games: your Bee IQ, and your Daily Garden time on the
 board for your Daily difficulty. Signing in is optional. If you are already signed in to Play Games
 on your phone, the game may be signed in automatically when it starts; otherwise the "Rankings"
-button asks Google Play Games to sign you in. The game works the same without it.
+button asks Google Play Games to sign you in. The game works the same without it, apart from the rankings.
 
 When you are signed in, the game sends your scores to Google Play Games. Google shows them on its
 leaderboards together with your Play Games player name and avatar, which other players can see. Your
