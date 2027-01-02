@@ -1,14 +1,14 @@
-
 # Privacy policy
 
-**Effective date: 1 January 2027**
+**Effective date: 2 January 2027**
 
 Fences of Bee Gardens ("the game") is made by Wesley, an independent developer ("I", "me"). This
 policy explains what information the game uses, why, and the choices you have.
 
 ## The short version
 
-- There are no accounts. I don't ask for your name, email address, phone number or contacts.
+- There are no accounts of my own. I don't ask for your name, email address, phone number or contacts.
+- Signing in to Google Play Games, for the leaderboards, is optional.
 - Your progress, settings and honey are kept on your phone.
 - The game shows ads from Google AdMob. Google collects some data to show and measure those ads, as
   described below.
@@ -79,6 +79,20 @@ request; like any website, GitHub receives your IP address to deliver the file, 
 Privacy Statement (<https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>).
 If your version is too old, the game asks you to update it through Google Play.
 
+## Leaderboards (Google Play Games)
+
+The game has leaderboards through Google Play Games: your Bee IQ, and your Daily Garden time on the
+board for your Daily difficulty. Signing in is optional. If you are already signed in to Play Games
+on your phone, the game may be signed in automatically when it starts; otherwise the "Rankings"
+button asks Google Play Games to sign you in. The game works the same without it.
+
+When you are signed in, the game sends your scores to Google Play Games. Google shows them on its
+leaderboards together with your Play Games player name and avatar, which other players can see. Your
+Play Games profile, its visibility settings and sign-in are handled by Google under the Google
+Privacy Policy (<https://policies.google.com/privacy>); I don't receive your Google account details.
+You can manage or delete your Play Games profile in the Google Play Games app or in your Google
+account settings.
+
 ## Backup
 
 If Android backup is turned on for your Google account, Android may back up the game's save file to
@@ -92,7 +106,8 @@ solution) to the app you pick. Nothing is shared unless you choose to.
 
 ## What I don't do
 
-- No accounts, no sign-in, no social features.
+- No accounts of my own. The only sign-in is the optional Google Play Games one, used for the
+  leaderboards.
 - No analytics of my own: the game sends nothing about you to me or to any server of mine (it only
   downloads the small settings file described under "Reviews and updates").
 - No precise location, contacts, photos, microphone or camera.
@@ -102,6 +117,8 @@ solution) to the app you pick. Nothing is shared unless you choose to.
 
 - Change ad consent in Settings > Privacy > Options.
 - Reset your advertising ID or opt out of personalised ads in your device settings.
+- Play without signing in to Google Play Games, or manage your Play Games profile and its visibility
+  in the Google Play Games app.
 - Buying "Remove ads" stops the banner and between-level ads (optional reward videos stay available).
 - Deleting the game, or clearing its storage in Android settings, deletes all game data on your phone.
   Because I hold no data about you, there is nothing for me to delete on a server; for data held by
@@ -120,4 +137,3 @@ If the game's data use changes, I will update this page and its effective date.
 ## Contact
 
 Questions about this policy: <dvwesley@gmail.com> (also in the game: Settings > Contact).
-
